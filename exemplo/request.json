@@ -1,0 +1,16 @@
+{
+  "agency": "City Transparency Office",
+  "subject": "Contract and invoices for park lighting maintenance, 2025",
+  "records": [
+    "Signed contract",
+    "Monthly invoices 2025",
+    "Inspection reports"
+  ],
+  "format": "digital (PDF/CSV)",
+  "requester": "Maria Silva",
+  "contact": "maria@example.org",
+  "deadline_days": 20,
+  "fee_waiver": true,
+  "reference_date": "2026-12-18",
+  "language": "en"
+}
